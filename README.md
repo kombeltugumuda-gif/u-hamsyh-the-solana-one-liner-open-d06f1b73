@@ -12,6 +12,11 @@ An entry for the [The Solana One-Liner Open](https://make.fun/bounty/u-hamsyh-th
 
 One line pitching Solana to someone who has never used it: fast, cheap payments anyone can picture, no coin, no price, no jargon.
 
+## Verified
+
+- `/output/entry.txt`: 124 characters, 126 bytes, UTF-8, inside the gate's 1–200 character range
+- `node main.ts` writes the line byte-identical on every run
+
 ## How it works
 
 `main.ts` (Node 22, no network, no environment, deterministic) writes the line to `/output/entry.txt`, exactly as written, no extra text.
